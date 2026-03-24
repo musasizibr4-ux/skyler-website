@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Skyler IT Services</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+}
+
+header {
+    background: #1e3a8a;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+nav {
+    background: #0f172a;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    padding: 40px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.card {
+    background: #1e293b;
+    padding: 20px;
+    margin: 10px 0;
+    border-radius: 10px;
+}
+
+button {
+    background: #22c55e;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: #16a34a;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #1e3a8a;
+    margin-top: 20px;
+}
+
+/* WhatsApp button */
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    padding: 15px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>Skyler IT Services</h1>
+    <p>Powering Your Digital Future</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#mission">Mission</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About Us</h2>
+    <div class="card">
+        Skyler IT Services is a professional IT company offering modern digital solutions,
+        website development, software support, cybersecurity, and business IT systems.
+    </div>
+</section>
+
+<section id="services">
+    <h2>Our Services</h2>
+
+    <div class="card">🌐 Website Development</div>
+    <div class="card">📱 Mobile App Development</div>
+    <div class="card">🖥️ IT Support & Maintenance</div>
+    <div class="card">☁️ Cloud Services</div>
+    <div class="card">🔐 Cybersecurity</div>
+    <div class="card">📊 Business IT Solutions</div>
+    <div class="card">🎨 Graphic Design & Branding</div>
+    <div class="card">📢 Digital Marketing</div>
+</section>
+
+<section id="mission">
+    <h2>Our Mission</h2>
+    <div class="card">
+        To deliver high-quality IT solutions that empower businesses and build strong digital presence worldwide.
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <div class="card">
+        Phone: 0741954852 <br>
+        WhatsApp: 0741954852 <br>
+    </div>
+
+    <button onclick="alert('Thanks for contacting Skyler IT Services!')">
+        Send Message
+    </button>
+</section>
+
+<footer>
+    <p>© 2026 Skyler IT Services. All Rights Reserved.</p>
+</footer>
+
+<!-- WhatsApp Floating Button -->
+<a class="whatsapp" href="https://wa.me/0741954852" target="_blank">
+    WhatsApp Us
+</a>
+
+</body>
+</html>
